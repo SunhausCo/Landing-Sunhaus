@@ -1,1 +1,5 @@
-# Landing-Sunhaus
+# Landing Sunhaus
+
+Sitio web de Sunhaus & Co (https://sunhausco.com): una sola página en `index.html`.
+
+Historial traído desde `ChristianF23/sunhaus_co_landing` el 27-nov-2026.
